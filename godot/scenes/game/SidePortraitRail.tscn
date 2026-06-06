@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://sideportraitrailqueen"]
+
+[ext_resource type="Script" path="res://scripts/ui/side_portrait_rail.gd" id="1"]
+
+[node name="SidePortraitRail" type="Control"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+script = ExtResource("1")

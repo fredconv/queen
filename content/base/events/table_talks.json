@@ -1,0 +1,7 @@
+{
+  "id": "event.table_talks",
+  "effect_id": "round_heat_bonus",
+  "name_key": "event.table_talks.name",
+  "description_key": "event.table_talks.description",
+  "art_key": "event.table_talks.art"
+}

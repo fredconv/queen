@@ -1,0 +1,91 @@
+---
+description: Queen of Spades Roguelite MVP — headless Python prototype
+alwaysApply: true
+---
+
+# Project: Queen of Spades Roguelite MVP
+
+Build a minimal Python prototype of a roguelite trick-taking card game inspired by Hearts.
+
+## Isolation — not FuelRadar
+
+This repo is **Queen only**. It is **totally separate** from FuelRadar: no shared code, stack, or architecture.
+
+When working here, **ignore and do not apply** any FuelRadar-related guidance:
+
+- No React Native, Expo, TypeScript, Supabase, Mapbox, or mobile UI
+- No FuelRadar folder layout (`/app`, `/hooks`, `/services`, etc.)
+- No FuelRadar logger, env vars, RLS, or Realtime patterns
+- Do not use FuelRadar/mobile skills (`react-native`, `mapbox`, `supabase`, etc.)
+
+**Only this file defines how to build Queen.** If another rule conflicts with Queen, Queen wins.
+
+## Goal
+
+Validate gameplay fun and systemic behavior before building the final Godot version.
+
+The Python prototype is a gameplay laboratory:
+- rules
+- AI
+- scoring
+- balancing
+- simulations
+- reports
+- tests
+
+It is not the final rendering engine.
+
+## Architecture principle — headless core
+
+The game must be designed as a **headless engine**.
+
+The core gameplay must not know whether it is used by:
+- terminal UI
+- automated simulation
+- tests
+- future Godot frontend
+
+The terminal is only a presentation layer.
+
+## Hard constraints
+
+- Python only.
+- Terminal UI is allowed, but only outside the core.
+- No graphics.
+- No external dependencies unless explicitly approved.
+- Keep files small and readable.
+- Prefer simple deterministic logic over clever abstractions.
+- Add tests for scoring, trick resolution, AI decisions, Heat, relics, and run logic.
+- Do not add features outside the current task.
+- Do not refactor unrelated files.
+- Before coding, summarize the intended change.
+- After coding, explain how to run and test it.
+
+## Headless rules
+
+The gameplay core must never:
+
+- call `print()`
+- call `input()`
+- read terminal-specific state
+- format terminal text
+- depend on CLI arguments
+- contain ANSI colors
+- directly handle human input
+- know about terminal menus
+- know about Godot, rendering, animation, or audio
+
+The gameplay core must only:
+
+- receive structured input
+- update game state
+- return structured results
+- emit structured events
+- stay deterministic when given the same seed and actions
+
+Good examples:
+
+```python
+result = resolve_trick(game_state, played_cards)
+action = choose_ai_card(ai_player, game_state)
+heat = calculate_heat(player, game_state)

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="RelicData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/data/RelicData.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/themes/gothic/sprites/card_relique_temporaire.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "relic.golden_teeth"
+bridge_name = "Golden Teeth"
+effect_id = "golden_teeth"
+name_key = "relic.golden_teeth.name"
+description_key = "relic.golden_teeth.description"
+flavor_key = "relic.golden_teeth.flavor"
+sprite = ExtResource("2")
+rarity = "rare"
+cost_hint = 10

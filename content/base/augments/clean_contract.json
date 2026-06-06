@@ -1,0 +1,11 @@
+{
+  "id": "augment.clean_contract",
+  "effect_id": "bonus_gold_on_clean_round",
+  "rarity": "uncommon",
+  "slot_cost": 1,
+  "cost_hint": 10,
+  "tags": ["economy", "mastery"],
+  "name_key": "augment.clean_contract.name",
+  "description_key": "augment.clean_contract.description",
+  "sprite_key": "augment.clean_contract.sprite"
+}

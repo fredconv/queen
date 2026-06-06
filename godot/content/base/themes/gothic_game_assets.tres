@@ -1,0 +1,38 @@
+[gd_resource type="Resource" script_class="ThemeGameAssets" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/data/ThemeGameAssets.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+fallback_assets_path = ""
+hud_panel = "res://assets/themes/gothic/sprites/hud_panel_left.png"
+table_background = "res://assets/themes/gothic/sprites/table_felt.png"
+card_frame = "res://assets/themes/gothic/sprites/card_frame_front.png"
+card_back = "res://assets/themes/gothic/sprites/card_back.png"
+relic_frame = "res://assets/themes/gothic/sprites/card_relique_temporaire.png"
+suit_heart = "res://assets/themes/gothic/sprites/suit_heart.png"
+suit_diamond = "res://assets/themes/gothic/sprites/suit_diamond.png"
+suit_spade = "res://assets/themes/gothic/sprites/suit_spade.png"
+suit_club = "res://assets/themes/gothic/sprites/suit_club.png"
+portrait_player = "res://assets/themes/gothic/sprites/personnage_player.png"
+portrait_accountant = "res://assets/themes/gothic/sprites/personnage_comptable.png"
+portrait_butcher = "res://assets/themes/gothic/sprites/personnage_butcher.png"
+portrait_widow = "res://assets/themes/gothic/sprites/personnage_widow.png"
+shop_background = "res://assets/themes/gothic/sprites/boutique_background.png"
+shop_bg_texture_size = Vector2(1369, 1149)
+buttons_ui_sheet = "res://assets/themes/gothic/sprites/buttons_ui_sheet.png"
+color_text = Color(0.847059, 0.752941, 0.564706, 1)
+color_text_on_background = Color(0.847059, 0.752941, 0.564706, 1)
+color_trick_player = Color(0.909804, 0.831373, 0.658824, 1)
+color_panel_bg = Color(0.0392157, 0.0392157, 0.0705882, 1)
+color_panel_border = Color(0.768627, 0.647059, 0.454902, 1)
+color_leader = Color(0.909804, 0.788235, 0.478431, 1)
+color_border_recent = Color(0.701961, 0.227451, 0.227451, 1)
+color_border_played = Color(0.352941, 0.352941, 0.352941, 1)
+color_shop_feedback = Color(0.768627, 0.290196, 0.290196, 1)
+color_round_end_title = Color(0.909804, 0.788235, 0.478431, 1)
+color_round_end_quote = Color(0.768627, 0.290196, 0.290196, 1)
+color_round_end_winner = Color(0.909804, 0.788235, 0.478431, 1)
+color_card_bg = Color(0.117647, 0.117647, 0.164706, 1)
+color_rank_red = Color(0.909804, 0.364706, 0.364706, 1)
+color_rank_gold = Color(0.768627, 0.647059, 0.454902, 1)

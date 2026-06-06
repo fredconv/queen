@@ -1,0 +1,7 @@
+{
+  "id": "run_modifier.heat_on_trick_win",
+  "effect_id": "heat_gain_on_trick_win",
+  "params": { "heat_gain": 1 },
+  "name_key": "run_modifier.heat_on_trick_win.name",
+  "description_key": "run_modifier.heat_on_trick_win.description"
+}

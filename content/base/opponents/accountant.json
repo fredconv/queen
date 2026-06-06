@@ -1,0 +1,32 @@
+{
+  "id": "opponent.accountant",
+  "player_name": "Accountant",
+  "ai_profile": "accountant",
+  "name_key": "opponent.accountant.name",
+  "subtitle_key": "opponent.accountant.subtitle",
+  "style_key": "opponent.accountant.style",
+  "description_key": "opponent.accountant.description",
+  "style_description_key": "opponent.accountant.style_description",
+  "quote_key": "opponent.accountant.quote",
+  "victory_quote_key": "opponent.accountant.victory_quote",
+  "table_gaze_key": "opponent.accountant.table_gaze",
+  "intention_key": "opponent.accountant.intention",
+  "intention_probability": 82,
+  "behavior": {
+    "aggression": 1,
+    "patience": 6,
+    "prevision": 8,
+    "ruse": 4
+  },
+  "observation_keys": [
+    "opponent.accountant.obs.1",
+    "opponent.accountant.obs.2",
+    "opponent.accountant.obs.3",
+    "opponent.accountant.obs.4"
+  ],
+  "knowledge_entry_keys": [
+    "knowledge.accountant.never_overpays"
+  ],
+  "knowledge_unlock_thresholds": [1, 2, 3, 4, 5],
+  "portrait_path": "assets/themes/gothic/sprites/personnage_comptable.png"
+}

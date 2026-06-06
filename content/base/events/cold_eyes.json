@@ -1,0 +1,7 @@
+{
+  "id": "event.cold_eyes",
+  "effect_id": "queen_marked",
+  "name_key": "event.cold_eyes.name",
+  "description_key": "event.cold_eyes.description",
+  "art_key": "event.cold_eyes.art"
+}

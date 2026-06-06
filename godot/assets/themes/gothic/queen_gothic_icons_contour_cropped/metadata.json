@@ -1,0 +1,402 @@
+[
+  {
+    "index": 1,
+    "name": "icon_new_run_crown",
+    "grid_row": 1,
+    "grid_col": 1,
+    "bbox": [
+      0,
+      4,
+      180,
+      142
+    ],
+    "size": [
+      180,
+      138
+    ]
+  },
+  {
+    "index": 2,
+    "name": "icon_codex_book",
+    "grid_row": 1,
+    "grid_col": 2,
+    "bbox": [
+      244,
+      15,
+      383,
+      154
+    ],
+    "size": [
+      139,
+      139
+    ]
+  },
+  {
+    "index": 3,
+    "name": "icon_relics_pendant",
+    "grid_row": 1,
+    "grid_col": 3,
+    "bbox": [
+      467,
+      4,
+      564,
+      150
+    ],
+    "size": [
+      97,
+      146
+    ]
+  },
+  {
+    "index": 4,
+    "name": "icon_stats_bars",
+    "grid_row": 1,
+    "grid_col": 4,
+    "bbox": [
+      651,
+      7,
+      797,
+      135
+    ],
+    "size": [
+      146,
+      128
+    ]
+  },
+  {
+    "index": 5,
+    "name": "icon_options_cog",
+    "grid_row": 1,
+    "grid_col": 5,
+    "bbox": [
+      872,
+      5,
+      1023,
+      147
+    ],
+    "size": [
+      151,
+      142
+    ]
+  },
+  {
+    "index": 6,
+    "name": "icon_deck_cards",
+    "grid_row": 2,
+    "grid_col": 1,
+    "bbox": [
+      9,
+      222,
+      182,
+      364
+    ],
+    "size": [
+      173,
+      142
+    ]
+  },
+  {
+    "index": 7,
+    "name": "icon_victory_trophy",
+    "grid_row": 2,
+    "grid_col": 2,
+    "bbox": [
+      247,
+      224,
+      396,
+      363
+    ],
+    "size": [
+      149,
+      139
+    ]
+  },
+  {
+    "index": 8,
+    "name": "icon_shop_purse",
+    "grid_row": 2,
+    "grid_col": 3,
+    "bbox": [
+      449,
+      221,
+      588,
+      366
+    ],
+    "size": [
+      139,
+      145
+    ]
+  },
+  {
+    "index": 9,
+    "name": "icon_skull",
+    "grid_row": 2,
+    "grid_col": 4,
+    "bbox": [
+      665,
+      221,
+      797,
+      366
+    ],
+    "size": [
+      132,
+      145
+    ]
+  },
+  {
+    "index": 10,
+    "name": "icon_heart",
+    "grid_row": 2,
+    "grid_col": 5,
+    "bbox": [
+      878,
+      227,
+      1019,
+      358
+    ],
+    "size": [
+      141,
+      131
+    ]
+  },
+  {
+    "index": 11,
+    "name": "icon_gold_coins",
+    "grid_row": 3,
+    "grid_col": 1,
+    "bbox": [
+      10,
+      414,
+      172,
+      557
+    ],
+    "size": [
+      162,
+      143
+    ]
+  },
+  {
+    "index": 12,
+    "name": "icon_heat_flame",
+    "grid_row": 3,
+    "grid_col": 2,
+    "bbox": [
+      263,
+      416,
+      379,
+      557
+    ],
+    "size": [
+      116,
+      141
+    ]
+  },
+  {
+    "index": 13,
+    "name": "icon_resilience_shield",
+    "grid_row": 3,
+    "grid_col": 3,
+    "bbox": [
+      457,
+      418,
+      578,
+      557
+    ],
+    "size": [
+      121,
+      139
+    ]
+  },
+  {
+    "index": 14,
+    "name": "icon_locked_padlock",
+    "grid_row": 3,
+    "grid_col": 4,
+    "bbox": [
+      678,
+      417,
+      789,
+      557
+    ],
+    "size": [
+      111,
+      140
+    ]
+  },
+  {
+    "index": 15,
+    "name": "icon_observation_eye",
+    "grid_row": 3,
+    "grid_col": 5,
+    "bbox": [
+      863,
+      421,
+      1036,
+      557
+    ],
+    "size": [
+      173,
+      136
+    ]
+  },
+  {
+    "index": 16,
+    "name": "icon_player_mask",
+    "grid_row": 4,
+    "grid_col": 1,
+    "bbox": [
+      35,
+      612,
+      160,
+      741
+    ],
+    "size": [
+      125,
+      129
+    ]
+  },
+  {
+    "index": 17,
+    "name": "icon_raven",
+    "grid_row": 4,
+    "grid_col": 2,
+    "bbox": [
+      234,
+      610,
+      388,
+      741
+    ],
+    "size": [
+      154,
+      131
+    ]
+  },
+  {
+    "index": 18,
+    "name": "icon_time_hourglass",
+    "grid_row": 4,
+    "grid_col": 3,
+    "bbox": [
+      473,
+      612,
+      562,
+      741
+    ],
+    "size": [
+      89,
+      129
+    ]
+  },
+  {
+    "index": 19,
+    "name": "icon_unlocked_padlock",
+    "grid_row": 4,
+    "grid_col": 4,
+    "bbox": [
+      680,
+      609,
+      796,
+      741
+    ],
+    "size": [
+      116,
+      132
+    ]
+  },
+  {
+    "index": 20,
+    "name": "icon_hand_cards_black",
+    "grid_row": 4,
+    "grid_col": 5,
+    "bbox": [
+      870,
+      613,
+      1036,
+      741
+    ],
+    "size": [
+      166,
+      128
+    ]
+  },
+  {
+    "index": 21,
+    "name": "icon_scroll",
+    "grid_row": 5,
+    "grid_col": 1,
+    "bbox": [
+      14,
+      735,
+      179,
+      910
+    ],
+    "size": [
+      165,
+      175
+    ]
+  },
+  {
+    "index": 22,
+    "name": "icon_dice",
+    "grid_row": 5,
+    "grid_col": 2,
+    "bbox": [
+      240,
+      735,
+      408,
+      900
+    ],
+    "size": [
+      168,
+      165
+    ]
+  },
+  {
+    "index": 23,
+    "name": "icon_sword",
+    "grid_row": 5,
+    "grid_col": 3,
+    "bbox": [
+      458,
+      735,
+      579,
+      910
+    ],
+    "size": [
+      121,
+      175
+    ]
+  },
+  {
+    "index": 24,
+    "name": "icon_playing_cards_red",
+    "grid_row": 5,
+    "grid_col": 4,
+    "bbox": [
+      658,
+      735,
+      811,
+      906
+    ],
+    "size": [
+      153,
+      171
+    ]
+  },
+  {
+    "index": 25,
+    "name": "icon_unknown_question_sigil",
+    "grid_row": 5,
+    "grid_col": 5,
+    "bbox": [
+      869,
+      735,
+      1025,
+      919
+    ],
+    "size": [
+      156,
+      184
+    ]
+  }
+]

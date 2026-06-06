@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="SoundPackData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/data/SoundPackData.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "sound_pack.gothic"
+fallback_sound_pack_id = "sound_pack.gothic"
+music_main_menu = ""
+music_ambient = "res://assets/themes/gothic/musics/menieldm-shadows-beneath-the-keep-495833.mp3"
+ui_click = ""

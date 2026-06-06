@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://c05ph003tm8wi"]
+
+[ext_resource type="Script" uid="uid://dn2s6eejanrc4" path="res://scripts/ui/gothic_home_menu_button.gd" id="1_script"]
+
+[node name="GothicHomeMenuButton" type="Button" unique_id=310691665]
+custom_minimum_size = Vector2(220, 120)
+size_flags_vertical = 3
+focus_mode = 0
+flat = true
+script = ExtResource("1_script")
+
+[node name="Background" type="TextureRect" parent="." unique_id=288085569]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Content" type="VBoxContainer" parent="." unique_id=1577208988]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/separation = 4
+alignment = 1
+
+[node name="Icon" type="TextureRect" parent="Content" unique_id=107698329]
+custom_minimum_size = Vector2(52, 52)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="Content" unique_id=891390048]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0.909804, 0.788235, 0.478431, 1)
+theme_override_font_sizes/font_size = 15
+text = "LABEL"
+horizontal_alignment = 1
+vertical_alignment = 1

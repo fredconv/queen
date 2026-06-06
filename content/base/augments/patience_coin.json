@@ -1,0 +1,11 @@
+{
+  "id": "augment.patience_coin",
+  "effect_id": "flat_gold_per_round",
+  "rarity": "common",
+  "slot_cost": 1,
+  "cost_hint": 8,
+  "tags": ["economy"],
+  "name_key": "augment.patience_coin.name",
+  "description_key": "augment.patience_coin.description",
+  "sprite_key": "augment.patience_coin.sprite"
+}

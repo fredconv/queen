@@ -1,0 +1,11 @@
+{
+  "id": "augment.merchants_pact",
+  "effect_id": "shop_gold_discount",
+  "rarity": "uncommon",
+  "slot_cost": 1,
+  "cost_hint": 10,
+  "tags": ["economy", "shop"],
+  "name_key": "augment.merchants_pact.name",
+  "description_key": "augment.merchants_pact.description",
+  "sprite_key": "augment.merchants_pact.sprite"
+}

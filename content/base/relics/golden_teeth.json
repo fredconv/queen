@@ -1,0 +1,11 @@
+{
+  "id": "relic.golden_teeth",
+  "bridge_name": "Golden Teeth",
+  "effect_id": "golden_teeth",
+  "name_key": "relic.golden_teeth.name",
+  "description_key": "relic.golden_teeth.description",
+  "flavor_key": "relic.golden_teeth.flavor",
+  "sprite_path": "assets/themes/gothic/sprites/card_relique_temporaire.png",
+  "rarity": "rare",
+  "cost_hint": 10
+}

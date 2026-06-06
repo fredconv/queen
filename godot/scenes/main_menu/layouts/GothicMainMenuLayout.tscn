@@ -1,0 +1,170 @@
+[gd_scene load_steps=5 format=3 uid="uid://bqxqueengothiclayout01"]
+
+[ext_resource type="PackedScene" uid="uid://bqxqueennewspanel01" path="res://scenes/main_menu/widgets/NewsPanel.tscn" id="1_news"]
+[ext_resource type="PackedScene" uid="uid://bqxqueensocialpanel01" path="res://scenes/main_menu/widgets/SocialPanel.tscn" id="2_social"]
+[ext_resource type="Texture2D" path="res://assets/themes/gothic/sprites/layout_accueil_no_menu.png" id="3_bg"]
+[ext_resource type="PackedScene" uid="uid://bqxqueenhomebtn01" path="res://scenes/main_menu/widgets/GothicHomeMenuButton.tscn" id="4_homebtn"]
+
+[node name="GothicMainMenuLayout" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("3_bg")
+expand_mode = 1
+stretch_mode = 6
+texture_filter = 0
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 48
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 56
+
+[node name="MainRow" type="HBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="LeftColumn" type="VBoxContainer" parent="MarginContainer/MainRow"]
+custom_minimum_size = Vector2(236, 0)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 8
+
+[node name="NewRunButton" parent="MarginContainer/MainRow/LeftColumn" instance=ExtResource("4_homebtn")]
+unique_name_in_owner = true
+layout_mode = 2
+label_key = "ui.main_menu.new_run"
+icon_id = "01_icon_new_run_crown"
+
+[node name="CodexButton" parent="MarginContainer/MainRow/LeftColumn" instance=ExtResource("4_homebtn")]
+unique_name_in_owner = true
+layout_mode = 2
+label_key = "ui.main_menu.codex"
+icon_id = "02_icon_codex_book"
+coming_soon = true
+
+[node name="RelicsButton" parent="MarginContainer/MainRow/LeftColumn" instance=ExtResource("4_homebtn")]
+unique_name_in_owner = true
+layout_mode = 2
+label_key = "ui.main_menu.relics"
+icon_id = "03_icon_relics_pendant"
+coming_soon = true
+
+[node name="StatsButton" parent="MarginContainer/MainRow/LeftColumn" instance=ExtResource("4_homebtn")]
+unique_name_in_owner = true
+layout_mode = 2
+label_key = "ui.main_menu.stats"
+icon_id = "04_icon_stats_bars"
+coming_soon = true
+
+[node name="OptionsButton" parent="MarginContainer/MainRow/LeftColumn" instance=ExtResource("4_homebtn")]
+unique_name_in_owner = true
+layout_mode = 2
+label_key = "ui.main_menu.options"
+icon_id = "05_icon_options_cog"
+
+[node name="CenterColumn" type="VBoxContainer" parent="MarginContainer/MainRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 16
+
+[node name="TopSpacer" type="Control" parent="MarginContainer/MainRow/CenterColumn"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="TitleBlock" type="VBoxContainer" parent="MarginContainer/MainRow/CenterColumn"]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="TitleLabel" type="Label" parent="MarginContainer/MainRow/CenterColumn/TitleBlock"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.909804, 0.788235, 0.478431, 1)
+theme_override_font_sizes/font_size = 72
+text = "QUEEN"
+horizontal_alignment = 1
+
+[node name="SubtitleLabel" type="Label" parent="MarginContainer/MainRow/CenterColumn/TitleBlock"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.768627, 0.290196, 0.290196, 1)
+theme_override_font_sizes/font_size = 28
+text = "TERMINAL DRAMATIC"
+horizontal_alignment = 1
+
+[node name="TaglineLabel" type="Label" parent="MarginContainer/MainRow/CenterColumn/TitleBlock"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.847059, 0.752941, 0.564706, 1)
+theme_override_font_sizes/font_size = 18
+text = "BUILD. COMBINE. REIGN."
+horizontal_alignment = 1
+
+[node name="BottomSpacer" type="Control" parent="MarginContainer/MainRow/CenterColumn"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="RightColumn" type="Control" parent="MarginContainer/MainRow"]
+visible = false
+custom_minimum_size = Vector2(240, 0)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="RightColumnPlaceholder" type="Label" parent="MarginContainer/MainRow/RightColumn"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+autowrap_mode = 2
+theme_override_colors/font_color = Color(0.768627, 0.647059, 0.454902, 0.6)
+theme_override_font_sizes/font_size = 12
+text = "Colonne droite réservée — actus, patch notes, DLC, défis (masquée v1, PR Theme)."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="NewsPanel" parent="." instance=ExtResource("1_news")]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -260.0
+offset_top = 24.0
+offset_right = -24.0
+offset_bottom = 360.0
+grow_horizontal = 0
+
+[node name="SocialPanel" parent="." instance=ExtResource("2_social")]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -260.0
+offset_top = -200.0
+offset_right = -24.0
+offset_bottom = -24.0
+grow_horizontal = 0
+grow_vertical = 0

@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="OpponentData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/data/OpponentData.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/themes/gothic/sprites/personnage_widow.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "opponent.widow"
+player_name = "Widow"
+ai_profile = "widow"
+name_key = "opponent.widow.name"
+subtitle_key = "opponent.widow.subtitle"
+style_key = "opponent.widow.style"
+description_key = "opponent.widow.description"
+style_description_key = "opponent.widow.style_description"
+quote_key = "opponent.widow.quote"
+victory_quote_key = "opponent.widow.victory_quote"
+table_gaze_key = "opponent.widow.table_gaze"
+intention_key = "opponent.widow.intention"
+intention_probability = 67
+behavior = {
+"aggression": 4,
+"patience": 8,
+"prevision": 6,
+"ruse": 8
+}
+observation_keys = PackedStringArray("opponent.widow.obs.1", "opponent.widow.obs.2", "opponent.widow.obs.3", "opponent.widow.obs.4")
+knowledge_entry_keys = PackedStringArray("knowledge.widow.avoids_queen_when_holding")
+knowledge_unlock_thresholds = PackedInt32Array(1, 2, 3, 4, 5)
+portrait = ExtResource("2")

@@ -1,0 +1,7 @@
+{
+  "id": "run_modifier.reduced_rewards",
+  "effect_id": "reduced_round_gold",
+  "params": { "gold_multiplier": 0.5 },
+  "name_key": "run_modifier.reduced_rewards.name",
+  "description_key": "run_modifier.reduced_rewards.description"
+}

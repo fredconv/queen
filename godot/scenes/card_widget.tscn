@@ -1,0 +1,169 @@
+[gd_scene load_steps=4 format=3 uid="uid://c3aj8qc6ts2am"]
+
+[ext_resource type="Script" path="res://scripts/card_widget.gd" id="1_card"]
+[ext_resource type="Texture2D" path="res://assets/themes/gothic/sprites/card_frame_front.png" id="2_frame"]
+[ext_resource type="Texture2D" path="res://assets/themes/gothic/sprites/card_back.png" id="3_back"]
+
+[node name="CardWidget" type="Control"]
+clip_contents = true
+custom_minimum_size = Vector2(96, 144)
+layout_mode = 2
+anchors_preset = 0
+script = ExtResource("1_card")
+editor_preview_theme_id = "theme.gothic"
+
+[node name="Content" type="Control" parent="."]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="CardBg" type="ColorRect" parent="Content"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.117647, 0.117647, 0.164706, 1)
+
+[node name="Frame" type="TextureRect" parent="Content"]
+modulate = Color(1, 1, 1, 1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_frame")
+expand_mode = 1
+stretch_mode = 0
+texture_filter = 0
+
+[node name="RankLabel" type="Label" parent="Content"]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 0
+anchor_left = 0.14
+anchor_top = 0.1
+anchor_right = 0.58
+anchor_bottom = 0.3
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.768627, 0.647059, 0.454902, 1)
+theme_override_font_sizes/font_size = 22
+text = "7"
+vertical_alignment = 1
+
+[node name="SuitIcon" type="TextureRect" parent="Content"]
+modulate = Color(1.28, 1.22, 1.12, 1)
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.48
+anchor_right = 0.5
+anchor_bottom = 0.92
+offset_left = -20.0
+offset_right = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 5
+texture_filter = 0
+
+[node name="CardBack" type="TextureRect" parent="Content"]
+visible = false
+modulate = Color(1, 1, 1, 1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("3_back")
+expand_mode = 1
+stretch_mode = 0
+texture_filter = 0
+
+[node name="HiddenVeilOverlay" type="ColorRect" parent="Content"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.62, 0.42, 0.92, 0.38)
+
+[node name="HiddenVeilLabel" type="Label" parent="Content"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = -6.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.658824, 0.517647, 0.909804, 1)
+theme_override_font_sizes/font_size = 11
+text = "Voilée"
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[node name="HiddenVeilHalo" type="Panel" parent="Content"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -3.0
+offset_top = -3.0
+offset_right = 3.0
+offset_bottom = 3.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="DisabledTint" type="ColorRect" parent="Content"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.5, 0.5, 0.55, 0.45)
+
+[node name="HighlightBorder" type="Panel" parent="Content"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="HoverBorder" type="Panel" parent="Content"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2

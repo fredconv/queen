@@ -1,0 +1,6 @@
+{
+  "id": "run_modifier.penalty_doubled",
+  "effect_id": "double_penalty_points",
+  "name_key": "run_modifier.penalty_doubled.name",
+  "description_key": "run_modifier.penalty_doubled.description"
+}

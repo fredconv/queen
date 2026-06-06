@@ -1,0 +1,11 @@
+{
+  "id": "augment.hoarders_instinct",
+  "effect_id": "gold_per_relic_owned",
+  "rarity": "common",
+  "slot_cost": 1,
+  "cost_hint": 10,
+  "tags": ["economy", "synergy"],
+  "name_key": "augment.hoarders_instinct.name",
+  "description_key": "augment.hoarders_instinct.description",
+  "sprite_key": "augment.hoarders_instinct.sprite"
+}

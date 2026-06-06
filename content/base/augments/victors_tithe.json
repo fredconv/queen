@@ -1,0 +1,11 @@
+{
+  "id": "augment.victors_tithe",
+  "effect_id": "bonus_gold_on_first_place",
+  "rarity": "rare",
+  "slot_cost": 1,
+  "cost_hint": 12,
+  "tags": ["economy", "placement"],
+  "name_key": "augment.victors_tithe.name",
+  "description_key": "augment.victors_tithe.description",
+  "sprite_key": "augment.victors_tithe.sprite"
+}

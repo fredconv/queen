@@ -1,0 +1,369 @@
+[gd_scene load_steps=6 format=3 uid="uid://bqxqueenmain01"]
+
+[ext_resource type="Script" path="res://scripts/main.gd" id="1_main"]
+[ext_resource type="Script" path="res://scripts/bridge_client.gd" id="2_bridge"]
+[ext_resource type="Texture2D" path="res://assets/themes/gothic/sprites/hud_panel_left.png" id="3_hud"]
+[ext_resource type="Texture2D" path="res://assets/themes/gothic/sprites/table_felt.png" id="4_felt"]
+
+[node name="Main" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_main")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0392157, 0.0392157, 0.0705882, 1)
+
+[node name="BridgeClient" type="Node" parent="."]
+script = ExtResource("2_bridge")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="RootHBox" type="HBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="HudPanel" type="Control" parent="MarginContainer/RootHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(280, 0)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="HudPatch" type="NinePatchRect" parent="MarginContainer/RootHBox/HudPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_hud")
+patch_margin_left = 28
+patch_margin_top = 24
+patch_margin_right = 28
+patch_margin_bottom = 24
+texture_filter = 0
+
+[node name="HudMargin" type="MarginContainer" parent="MarginContainer/RootHBox/HudPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_top = 48
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 36
+
+[node name="HudVBox" type="VBoxContainer" parent="MarginContainer/RootHBox/HudPanel/HudMargin"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="HudTitle" type="Label" parent="MarginContainer/RootHBox/HudPanel/HudMargin/HudVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+clip_text = true
+theme_override_font_sizes/font_size = 18
+text = "RESSOURCES"
+text_overrun_behavior = 3
+
+[node name="ResilienceLabel" type="Label" parent="MarginContainer/RootHBox/HudPanel/HudMargin/HudVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Résilience: —"
+
+[node name="GoldLabel" type="Label" parent="MarginContainer/RootHBox/HudPanel/HudMargin/HudVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Or: —"
+
+[node name="HeatLabel" type="Label" parent="MarginContainer/RootHBox/HudPanel/HudMargin/HudVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Heat: —"
+
+[node name="RelicsLabel" type="Label" parent="MarginContainer/RootHBox/HudPanel/HudMargin/HudVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+autowrap_mode = 2
+text = "Reliques: —"
+
+[node name="RelicsRow" type="HFlowContainer" parent="MarginContainer/RootHBox/HudPanel/HudMargin/HudVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/h_separation = 6
+theme_override_constants/v_separation = 6
+
+[node name="StatusLabel" type="Label" parent="MarginContainer/RootHBox/HudPanel/HudMargin/HudVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+autowrap_mode = 2
+text = "Statut: —"
+
+[node name="MainVBox" type="VBoxContainer" parent="MarginContainer/RootHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 12
+
+[node name="TableRow" type="HBoxContainer" parent="MarginContainer/RootHBox/MainVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 6.0
+theme_override_constants/separation = 8
+
+[node name="TrickPanel" type="Control" parent="MarginContainer/RootHBox/MainVBox/TableRow"]
+unique_name_in_owner = true
+clip_contents = false
+custom_minimum_size = Vector2(560, 580)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="TableFelt" type="NinePatchRect" parent="MarginContainer/RootHBox/MainVBox/TableRow/TrickPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_felt")
+texture_filter = 0
+patch_margin_left = 52
+patch_margin_top = 52
+patch_margin_right = 52
+patch_margin_bottom = 52
+
+[node name="TrickMargin" type="MarginContainer" parent="MarginContainer/RootHBox/MainVBox/TableRow/TrickPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 44
+theme_override_constants/margin_top = 48
+theme_override_constants/margin_right = 44
+theme_override_constants/margin_bottom = 48
+
+[node name="SeatClip" type="Control" parent="MarginContainer/RootHBox/MainVBox/TableRow/TrickPanel/TrickMargin"]
+layout_mode = 2
+clip_contents = false
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="SeatLayout" type="VBoxContainer" parent="MarginContainer/RootHBox/MainVBox/TableRow/TrickPanel/TrickMargin/SeatClip"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="SeatTopHost" type="CenterContainer" parent="MarginContainer/RootHBox/MainVBox/TableRow/TrickPanel/TrickMargin/SeatClip/SeatLayout"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 0
+
+[node name="SeatMidRow" type="HBoxContainer" parent="MarginContainer/RootHBox/MainVBox/TableRow/TrickPanel/TrickMargin/SeatClip/SeatLayout"]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 1.0
+theme_override_constants/separation = 4
+
+[node name="SeatLeftHost" type="CenterContainer" parent="MarginContainer/RootHBox/MainVBox/TableRow/TrickPanel/TrickMargin/SeatClip/SeatLayout/SeatMidRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 0
+
+[node name="CenterBox" type="CenterContainer" parent="MarginContainer/RootHBox/MainVBox/TableRow/TrickPanel/TrickMargin/SeatClip/SeatLayout/SeatMidRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TrickStatusLabel" type="Label" parent="MarginContainer/RootHBox/MainVBox/TableRow/TrickPanel/TrickMargin/SeatClip/SeatLayout/SeatMidRow/CenterBox"]
+unique_name_in_owner = true
+layout_mode = 2
+horizontal_alignment = 1
+text = "En attente du prochain pli…"
+
+[node name="SeatRightHost" type="CenterContainer" parent="MarginContainer/RootHBox/MainVBox/TableRow/TrickPanel/TrickMargin/SeatClip/SeatLayout/SeatMidRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 0
+
+[node name="SeatBottomHost" type="CenterContainer" parent="MarginContainer/RootHBox/MainVBox/TableRow/TrickPanel/TrickMargin/SeatClip/SeatLayout"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 0
+
+[node name="RightPanel" type="VBoxContainer" parent="MarginContainer/RootHBox/MainVBox/TableRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(120, 0)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 3
+theme_override_constants/separation = 0
+
+[node name="RightScroll" type="ScrollContainer" parent="MarginContainer/RootHBox/MainVBox/TableRow/RightPanel"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 1
+
+[node name="RightContent" type="VBoxContainer" parent="MarginContainer/RootHBox/MainVBox/TableRow/RightPanel/RightScroll"]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_constants/separation = 8
+
+[node name="RightToolsRow" type="HBoxContainer" parent="MarginContainer/RootHBox/MainVBox/TableRow/RightPanel/RightScroll/RightContent"]
+layout_mode = 2
+alignment = 2
+
+[node name="LogToggleButton" type="Button" parent="MarginContainer/RootHBox/MainVBox/TableRow/RightPanel/RightScroll/RightContent/RightToolsRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(40, 24)
+layout_mode = 2
+text = "Log"
+
+[node name="LogPanel" type="VBoxContainer" parent="MarginContainer/RootHBox/MainVBox/TableRow/RightPanel/RightScroll/RightContent"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+size_flags_vertical = 0
+
+[node name="EventLog" type="RichTextLabel" parent="MarginContainer/RootHBox/MainVBox/TableRow/RightPanel/RightScroll/RightContent/LogPanel"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0, 96)
+bbcode_enabled = false
+scroll_following = true
+text = "Journal d'événements…"
+
+[node name="EventStatePanel" type="PanelContainer" parent="MarginContainer/RootHBox/MainVBox/TableRow/RightPanel/RightScroll/RightContent"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(120, 0)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 3
+
+[node name="EventMargin" type="MarginContainer" parent="MarginContainer/RootHBox/MainVBox/TableRow/RightPanel/RightScroll/RightContent/EventStatePanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 4
+theme_override_constants/margin_top = 6
+theme_override_constants/margin_right = 4
+theme_override_constants/margin_bottom = 6
+
+[node name="EventVBox" type="VBoxContainer" parent="MarginContainer/RootHBox/MainVBox/TableRow/RightPanel/RightScroll/RightContent/EventStatePanel/EventMargin"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="EventTitle" type="Label" parent="MarginContainer/RootHBox/MainVBox/TableRow/RightPanel/RightScroll/RightContent/EventStatePanel/EventMargin/EventVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+autowrap_mode = 2
+theme_override_font_sizes/font_size = 11
+text = "Événement / État"
+
+[node name="EventArtFrame" type="PanelContainer" parent="MarginContainer/RootHBox/MainVBox/TableRow/RightPanel/RightScroll/RightContent/EventStatePanel/EventMargin/EventVBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 88)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="EventArt" type="TextureRect" parent="MarginContainer/RootHBox/MainVBox/TableRow/RightPanel/RightScroll/RightContent/EventStatePanel/EventMargin/EventVBox/EventArtFrame"]
+unique_name_in_owner = true
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+texture_filter = 0
+
+[node name="EventArtPlaceholderLabel" type="Label" parent="MarginContainer/RootHBox/MainVBox/TableRow/RightPanel/RightScroll/RightContent/EventStatePanel/EventMargin/EventVBox/EventArtFrame"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "(carte événement)"
+
+[node name="ChelemAlertLabel" type="Label" parent="MarginContainer/RootHBox/MainVBox/TableRow/RightPanel/RightScroll/RightContent/EventStatePanel/EventMargin/EventVBox"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+autowrap_mode = 2
+text = ""
+
+[node name="TargetingPressureLabel" type="Label" parent="MarginContainer/RootHBox/MainVBox/TableRow/RightPanel/RightScroll/RightContent/EventStatePanel/EventMargin/EventVBox"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+autowrap_mode = 2
+text = ""
+
+[node name="StateHeatLabel" type="Label" parent="MarginContainer/RootHBox/MainVBox/TableRow/RightPanel/RightScroll/RightContent/EventStatePanel/EventMargin/EventVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+autowrap_mode = 2
+theme_override_font_sizes/font_size = 11
+text = "Heat: —"
+
+[node name="TableEventLabel" type="Label" parent="MarginContainer/RootHBox/MainVBox/TableRow/RightPanel/RightScroll/RightContent/EventStatePanel/EventMargin/EventVBox"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+autowrap_mode = 2
+text = ""
+
+[node name="InputPromptLabel" type="Label" parent="MarginContainer/RootHBox/MainVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 0
+horizontal_alignment = 1
+text = ""
+
+[node name="HandScroll" type="ScrollContainer" parent="MarginContainer/RootHBox/MainVBox"]
+clip_contents = false
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 0
+horizontal_scroll_mode = 1
+vertical_scroll_mode = 0
+custom_minimum_size = Vector2(0, 128)
+
+[node name="CardChoices" type="HBoxContainer" parent="MarginContainer/RootHBox/MainVBox/HandScroll"]
+unique_name_in_owner = true
+clip_contents = false
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+theme_override_constants/separation = 8
+alignment = 2
+

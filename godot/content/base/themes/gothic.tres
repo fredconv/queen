@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="ThemeData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/data/ThemeData.gd" id="1"]
+[ext_resource type="Resource" path="res://content/base/themes/gothic_game_assets.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "theme.gothic"
+name_key = "theme.gothic.name"
+layout_id = "layout.gothic"
+fallback_theme_id = "theme.gothic"
+main_menu_background = "res://assets/themes/gothic/sprites/layout_accueil_no_menu.png"
+home_button_background = "res://assets/themes/gothic/sprites/hud_home_bouton_background.png"
+hud_panel = "res://assets/themes/gothic/sprites/hud_panel_left.png"
+table_background = "res://assets/themes/gothic/sprites/table_felt.png"
+menu_icons_dir = "res://assets/themes/gothic/queen_gothic_icons_contour_cropped/"
+menu_icon_suffix = ""
+color_title = Color(0.909804, 0.788235, 0.478431, 1)
+color_subtitle = Color(0.768627, 0.290196, 0.290196, 1)
+color_panel_border = Color(0.768627, 0.647059, 0.454902, 1)
+color_panel_bg = Color(0.070588, 0.070588, 0.109804, 1)
+color_tagline = Color(0.847059, 0.752941, 0.564706, 1)
+color_decor_accent = Color(0.701961, 0.227451, 0.227451, 1)
+color_background = Color(0.039216, 0.039216, 0.070588, 1)
+sound_pack_id = "sound_pack.gothic"
+game_assets = ExtResource("2")

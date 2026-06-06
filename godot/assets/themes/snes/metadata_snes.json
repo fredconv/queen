@@ -1,0 +1,452 @@
+[
+  {
+    "index": 1,
+    "name": "icon_new_run_crown",
+    "theme": "snes",
+    "filename": "01_icon_new_run_crown_snes.png",
+    "grid_row": 1,
+    "grid_col": 1,
+    "bbox": [
+      24,
+      27,
+      265,
+      210
+    ],
+    "size": [
+      241,
+      183
+    ]
+  },
+  {
+    "index": 2,
+    "name": "icon_codex_book",
+    "theme": "snes",
+    "filename": "02_icon_codex_book_snes.png",
+    "grid_row": 1,
+    "grid_col": 2,
+    "bbox": [
+      339,
+      31,
+      499,
+      218
+    ],
+    "size": [
+      160,
+      187
+    ]
+  },
+  {
+    "index": 3,
+    "name": "icon_relics_pendant",
+    "theme": "snes",
+    "filename": "03_icon_relics_pendant_snes.png",
+    "grid_row": 1,
+    "grid_col": 3,
+    "bbox": [
+      598,
+      28,
+      727,
+      218
+    ],
+    "size": [
+      129,
+      190
+    ]
+  },
+  {
+    "index": 4,
+    "name": "icon_stats_bars",
+    "theme": "snes",
+    "filename": "04_icon_stats_bars_snes.png",
+    "grid_row": 1,
+    "grid_col": 4,
+    "bbox": [
+      808,
+      28,
+      1024,
+      200
+    ],
+    "size": [
+      216,
+      172
+    ]
+  },
+  {
+    "index": 5,
+    "name": "icon_options_cog",
+    "theme": "snes",
+    "filename": "05_icon_options_cog_snes.png",
+    "grid_row": 1,
+    "grid_col": 5,
+    "bbox": [
+      1104,
+      24,
+      1308,
+      222
+    ],
+    "size": [
+      204,
+      198
+    ]
+  },
+  {
+    "index": 6,
+    "name": "icon_deck_cards",
+    "theme": "snes",
+    "filename": "06_icon_deck_cards_snes.png",
+    "grid_row": 2,
+    "grid_col": 1,
+    "bbox": [
+      23,
+      275,
+      254,
+      469
+    ],
+    "size": [
+      231,
+      194
+    ]
+  },
+  {
+    "index": 7,
+    "name": "icon_victory_trophy",
+    "theme": "snes",
+    "filename": "07_icon_victory_trophy_snes.png",
+    "grid_row": 2,
+    "grid_col": 2,
+    "bbox": [
+      330,
+      283,
+      507,
+      459
+    ],
+    "size": [
+      177,
+      176
+    ]
+  },
+  {
+    "index": 8,
+    "name": "icon_shop_purse",
+    "theme": "snes",
+    "filename": "08_icon_shop_purse_snes.png",
+    "grid_row": 2,
+    "grid_col": 3,
+    "bbox": [
+      573,
+      278,
+      751,
+      468
+    ],
+    "size": [
+      178,
+      190
+    ]
+  },
+  {
+    "index": 9,
+    "name": "icon_skull",
+    "theme": "snes",
+    "filename": "09_icon_skull_snes.png",
+    "grid_row": 2,
+    "grid_col": 4,
+    "bbox": [
+      850,
+      288,
+      1013,
+      471
+    ],
+    "size": [
+      163,
+      183
+    ]
+  },
+  {
+    "index": 10,
+    "name": "icon_heart",
+    "theme": "snes",
+    "filename": "10_icon_heart_snes.png",
+    "grid_row": 2,
+    "grid_col": 5,
+    "bbox": [
+      1106,
+      290,
+      1304,
+      470
+    ],
+    "size": [
+      198,
+      180
+    ]
+  },
+  {
+    "index": 11,
+    "name": "icon_gold_coins",
+    "theme": "snes",
+    "filename": "11_icon_gold_coins_snes.png",
+    "grid_row": 3,
+    "grid_col": 1,
+    "bbox": [
+      19,
+      507,
+      238,
+      690
+    ],
+    "size": [
+      219,
+      183
+    ]
+  },
+  {
+    "index": 12,
+    "name": "icon_heat_flame",
+    "theme": "snes",
+    "filename": "12_icon_heat_flame_snes.png",
+    "grid_row": 3,
+    "grid_col": 2,
+    "bbox": [
+      336,
+      515,
+      494,
+      690
+    ],
+    "size": [
+      158,
+      175
+    ]
+  },
+  {
+    "index": 13,
+    "name": "icon_resilience_shield",
+    "theme": "snes",
+    "filename": "13_icon_resilience_shield_snes.png",
+    "grid_row": 3,
+    "grid_col": 3,
+    "bbox": [
+      582,
+      512,
+      740,
+      697
+    ],
+    "size": [
+      158,
+      185
+    ]
+  },
+  {
+    "index": 14,
+    "name": "icon_locked_padlock",
+    "theme": "snes",
+    "filename": "14_icon_locked_padlock_snes.png",
+    "grid_row": 3,
+    "grid_col": 4,
+    "bbox": [
+      854,
+      508,
+      1003,
+      691
+    ],
+    "size": [
+      149,
+      183
+    ]
+  },
+  {
+    "index": 15,
+    "name": "icon_observation_eye",
+    "theme": "snes",
+    "filename": "15_icon_observation_eye_snes.png",
+    "grid_row": 3,
+    "grid_col": 5,
+    "bbox": [
+      1086,
+      512,
+      1322,
+      702
+    ],
+    "size": [
+      236,
+      190
+    ]
+  },
+  {
+    "index": 16,
+    "name": "icon_player_mask",
+    "theme": "snes",
+    "filename": "16_icon_player_mask_snes.png",
+    "grid_row": 4,
+    "grid_col": 1,
+    "bbox": [
+      58,
+      736,
+      218,
+      917
+    ],
+    "size": [
+      160,
+      181
+    ]
+  },
+  {
+    "index": 17,
+    "name": "icon_raven",
+    "theme": "snes",
+    "filename": "17_icon_raven_snes.png",
+    "grid_row": 4,
+    "grid_col": 2,
+    "bbox": [
+      304,
+      720,
+      517,
+      904
+    ],
+    "size": [
+      213,
+      184
+    ]
+  },
+  {
+    "index": 18,
+    "name": "icon_time_hourglass",
+    "theme": "snes",
+    "filename": "18_icon_time_hourglass_snes.png",
+    "grid_row": 4,
+    "grid_col": 3,
+    "bbox": [
+      604,
+      732,
+      718,
+      904
+    ],
+    "size": [
+      114,
+      172
+    ]
+  },
+  {
+    "index": 19,
+    "name": "icon_unlocked_padlock",
+    "theme": "snes",
+    "filename": "19_icon_unlocked_padlock_snes.png",
+    "grid_row": 4,
+    "grid_col": 4,
+    "bbox": [
+      854,
+      736,
+      1000,
+      906
+    ],
+    "size": [
+      146,
+      170
+    ]
+  },
+  {
+    "index": 20,
+    "name": "icon_hand_cards_black",
+    "theme": "snes",
+    "filename": "20_icon_hand_cards_black_snes.png",
+    "grid_row": 4,
+    "grid_col": 5,
+    "bbox": [
+      1091,
+      743,
+      1298,
+      918
+    ],
+    "size": [
+      207,
+      175
+    ]
+  },
+  {
+    "index": 21,
+    "name": "icon_scroll",
+    "theme": "snes",
+    "filename": "21_icon_scroll_snes.png",
+    "grid_row": 5,
+    "grid_col": 1,
+    "bbox": [
+      37,
+      946,
+      247,
+      1116
+    ],
+    "size": [
+      210,
+      170
+    ]
+  },
+  {
+    "index": 22,
+    "name": "icon_dice",
+    "theme": "snes",
+    "filename": "22_icon_dice_snes.png",
+    "grid_row": 5,
+    "grid_col": 2,
+    "bbox": [
+      307,
+      952,
+      511,
+      1111
+    ],
+    "size": [
+      204,
+      159
+    ]
+  },
+  {
+    "index": 23,
+    "name": "icon_sword",
+    "theme": "snes",
+    "filename": "23_icon_sword_snes.png",
+    "grid_row": 5,
+    "grid_col": 3,
+    "bbox": [
+      556,
+      943,
+      728,
+      1115
+    ],
+    "size": [
+      172,
+      172
+    ]
+  },
+  {
+    "index": 24,
+    "name": "icon_playing_cards_red",
+    "theme": "snes",
+    "filename": "24_icon_playing_cards_red_snes.png",
+    "grid_row": 5,
+    "grid_col": 4,
+    "bbox": [
+      821,
+      957,
+      1023,
+      1116
+    ],
+    "size": [
+      202,
+      159
+    ]
+  },
+  {
+    "index": 25,
+    "name": "icon_unknown_question_sigil",
+    "theme": "snes",
+    "filename": "25_icon_unknown_question_sigil_snes.png",
+    "grid_row": 5,
+    "grid_col": 5,
+    "bbox": [
+      1086,
+      942,
+      1293,
+      1127
+    ],
+    "size": [
+      207,
+      185
+    ]
+  }
+]

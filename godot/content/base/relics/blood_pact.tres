@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="RelicData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/data/RelicData.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/themes/gothic/sprites/card_relique_temporaire.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "relic.blood_pact"
+bridge_name = "Blood Pact"
+effect_id = "blood_pact"
+name_key = "relic.blood_pact.name"
+description_key = "relic.blood_pact.description"
+flavor_key = "relic.blood_pact.flavor"
+sprite = ExtResource("2")
+rarity = "common"
+cost_hint = 10

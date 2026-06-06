@@ -1,0 +1,49 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# --- Godot (projet dans godot/) ---
+godot/.godot/
+godot/EXPORT/
+godot/android/
+godot/*.tmp
+
+# --- Exports / builds locaux ---
+EXPORT/
+
+# --- IDE / éditeur ---
+.cursor/*
+!.cursor/rules/
+!.cursor/rules/**
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Debug / rapports locaux ---
+debug_reports/
+*.log
+
+# --- Secrets (ne jamais committer) ---
+.env
+.env.*
+*.pem
+credentials.json

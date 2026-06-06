@@ -1,0 +1,43 @@
+"""Événements structurés émis par le moteur headless."""
+
+from core.game_state import (
+    BloodPactTriggered,
+    CardPlayed,
+    ChelemAlertRaised,
+    GameEvent,
+    RelicEffectTriggered,
+    ResilienceUpdated,
+    RoundEnded,
+    RoundGoldAwarded,
+    RoundStarted,
+    RunSessionEnded,
+    ScoreboardUpdated,
+    RunModifierChoiceMade,
+    RunModifierPhaseStarted,
+    ShopChoiceMade,
+    ShopPhaseStarted,
+    TableEventTriggered,
+    TrickResolved,
+    TrickStarted,
+)
+
+__all__ = [
+    "BloodPactTriggered",
+    "CardPlayed",
+    "ChelemAlertRaised",
+    "GameEvent",
+    "RelicEffectTriggered",
+    "ResilienceUpdated",
+    "RoundEnded",
+    "RoundGoldAwarded",
+    "RoundStarted",
+    "RunSessionEnded",
+    "ScoreboardUpdated",
+    "RunModifierChoiceMade",
+    "RunModifierPhaseStarted",
+    "ShopChoiceMade",
+    "ShopPhaseStarted",
+    "TableEventTriggered",
+    "TrickResolved",
+    "TrickStarted",
+]

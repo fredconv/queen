@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="OpponentData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/data/OpponentData.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/themes/gothic/sprites/personnage_butcher.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "opponent.butcher"
+player_name = "Butcher"
+ai_profile = "butcher"
+name_key = "opponent.butcher.name"
+subtitle_key = "opponent.butcher.subtitle"
+style_key = "opponent.butcher.style"
+description_key = "opponent.butcher.description"
+style_description_key = "opponent.butcher.style_description"
+quote_key = "opponent.butcher.quote"
+victory_quote_key = "opponent.butcher.victory_quote"
+table_gaze_key = "opponent.butcher.table_gaze"
+intention_key = "opponent.butcher.intention"
+intention_probability = 74
+behavior = {
+"aggression": 8,
+"patience": 2,
+"prevision": 3,
+"ruse": 5
+}
+observation_keys = PackedStringArray("opponent.butcher.obs.1", "opponent.butcher.obs.2", "opponent.butcher.obs.3", "opponent.butcher.obs.4")
+knowledge_entry_keys = PackedStringArray("knowledge.butcher.overload_penalties")
+knowledge_unlock_thresholds = PackedInt32Array(1, 2, 3, 4, 5)
+portrait = ExtResource("2")

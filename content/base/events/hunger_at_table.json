@@ -1,0 +1,7 @@
+{
+  "id": "event.hunger_at_table",
+  "effect_id": "targeting_pressure_bonus",
+  "name_key": "event.hunger_at_table.name",
+  "description_key": "event.hunger_at_table.description",
+  "art_key": "event.hunger_at_table.art"
+}
